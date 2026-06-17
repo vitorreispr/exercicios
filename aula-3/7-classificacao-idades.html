@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Classificação de Idades</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Classificação de Idades</h1>
+
+            <label for="txtClassificacaoIdade">Informe sua idade:</label>
+            <input type="number" id="txtClassificacaoIdade">
+
+            <button onclick="botao_click()">Exibir sua Classificação</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var ClassificacaoIdade = document.getElementById("txtClassificacaoIdade").value;
+
+            var idade = parseInt(ClassificacaoIdade);
+
+            var mensagem = "";
+
+            if (idade <= 12) {
+                mensagem = "CRIANÇA";
+            }
+            else if (idade > 12 && idade <= 17) {
+                mensagem = "ADOLESCENTE";
+            }
+            else if (idade > 18 && idade <= 59) {
+                mensagem = "ADULTO";
+            }      
+            else if (idade > 60) {
+                mensagem = "IDOSO";
+            }
+
+            alert(mensagem);
+
+            txtClassificacaoIdade.value = "";
+            txtClassificacaoIdade.focus();
+        }
+
+    </script>
+
+</body>
+</html>

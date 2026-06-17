@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Mostrar Idade e Nome</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Mostrar Idade e Nome</h1>
+
+            <label for="txtNome">Digite o seu nome:</label>
+            <input type="text" id="txtNome">
+
+            <label for="txtIdade">Digite sua Idade:</label>
+            <input type="number" id="txtIdade">
+
+            <button onclick="botao_click()">Exibe o Nome e Idade</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var nome = document.getElementById("txtNome").value;
+
+            var idade = document.getElementById("txtIdade").value;
+
+            var idadeTexto = parseInt(idade);
+
+            var mensagem1 = "O seu nome é " + nome;
+
+            var mensagem2 = "Sua idade é " + idade;
+
+            alert(mensagem1);
+
+            alert(mensagem2);
+
+            txtNome.value = "";
+            txtIdade.value = "";
+
+            txtNome.focus();
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Maior de dois números</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Maior de dois números</h1>
+
+            <label for="txtPrimeiroNumero">Digite o primeiro número:</label>
+            <input type="number" id="txtPrimeiroNumero">
+
+            <label for="txtSegundoNumero">Informe o segundo número:</label>
+            <input type="number" id="txtSegundoNumero">
+
+            <button onclick="botao_click()">Exibar o Maior entre os Dois</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var PrimeiroNumero = parseInt(document.getElementById("txtPrimeiroNumero").value);
+
+            var SegundoNumero = parseInt(document.getElementById("txtSegundoNumero").value);
+
+            if (PrimeiroNumero > SegundoNumero) {
+                alert("O Primeiro número é Maior");
+            }
+            else if (SegundoNumero > PrimeiroNumero) {
+                alert("O Segundo número é o Maior");
+            }
+            else if (PrimeiroNumero == SegundoNumero) {
+                alert("Os Dois números são Iguais");
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

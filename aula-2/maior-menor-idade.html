@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Maior ou Menor de idade</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Maior ou Menor de idade</h1>
+
+            <label for="txtIdade">Digite sua idade:</label>
+            
+            <input type="number" id="txtIdade">
+
+            <button onclick="botao_click()">Exibar se é maior ou Menor de idade</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var idade = parseInt(document.getElementById("txtIdade").value);
+
+            if (idade < 18) {
+                alert("Você é menor de idade!");
+            }
+            else (idade >= 18) 
+                alert("Você é maior de idade!")
+            }
+               
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Declara o Maior número entre três.</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Declara o Maior número entre três.</h1>
+
+            <label for="Numero1">Digite o primeiro número:</label>
+            <input type="number" id="Numero1">
+
+            <label for="Numero2">Digite o segundo número:</label>
+            <input type="number" id="Numero2">
+
+            <label for="Numero3">Digite o terceiro número:</label>
+            <input type="number" id="Numero3">
+
+            <button onclick="botao_click()">Informe o Maior número</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            PrimeiroNumero = parseInt(document.getElementById("Numero1").value);
+
+            SegundoNumero = parseInt(document.getElementById("Numero2").value);
+
+            TerceiroNumero = parseInt(document.getElementById("Numero3").value);
+
+            if (PrimeiroNumero > SegundoNumero) {
+                alert("O Primeiro número é Maior");
+            }
+            else if (SegundoNumero > TerceiroNumero) {
+                alert("O Segundo número é Maior");
+            }
+            else if (TerceiroNumero > SegundoNumero && TerceiroNumero > PrimeiroNumero) {
+                alert("O Terceiro número é o Maior");
+            }
+
+            Numero1.value = "";
+            Numero2.value = "";
+            Numero3.value = "";
+        }
+
+    </script>
+
+</body>
+</html>

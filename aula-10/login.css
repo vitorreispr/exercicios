@@ -1,0 +1,28 @@
+button {
+    width: 100%
+}
+
+input[type="email"], 
+input[type="password"] {
+    width: 100%
+}
+
+.esqueceu-senha {
+    float: right;
+    font-size: 13px;
+}
+
+.box {
+    width: 300px
+}
+
+.erro {
+    background: #de2a2a;
+    color: #fff;
+    padding: 5px;
+    margin: 15px 0;
+    border-radius: 3px;
+    display: none;
+    text-align: center;
+
+}

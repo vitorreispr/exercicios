@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Área</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Área</h1>
+
+            <p>informe abaixo a altura e base de retângulo para calcular.</p>
+
+            <label for="txtAltura">Digite a altura do retângulo:</label><input type="number" id="txtAltura" />
+
+            <label for="txtBase">Digite a base do retãngulo:</label><input type="number" id="txtBase" />
+
+            <button onclick="calcular_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function calcular_click() {
+
+            var altura = document.getElementById("txtAltura").value;
+
+            var alturaNumero1 = parseInt(altura);
+
+            var base = document.getElementById("txtBase").value;
+
+            var baseNumero2 = parseInt(base);
+
+            var area = alturaNumero1 * baseNumero2;
+
+            var mensagem = "A área é de " + area;
+
+            alert(mensagem);
+
+        }
+
+    </script>
+
+</body>
+</html>

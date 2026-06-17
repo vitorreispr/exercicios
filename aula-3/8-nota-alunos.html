@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Nota do Aluno</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Nota do Alunos</h1>
+
+            <label for="txtNotaAluno1">Informe primeira nota:</label>
+            <input type="number" id="txtNotaAluno1">
+
+            <label for="txtNotaAluno2">Informe a segunda nota:</label>
+            <input type="number" id="txtNotaAluno2">
+
+            <button onclick="botao_click()">exibir Notas</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var txtNotaAluno1 = document.getElementById("txtNotaAluno1").value;
+
+            var NotaAluno1 = parseFloat(txtNotaAluno1);
+
+            var txtNotaAluno2 = document.getElementById("txtNotaAluno2").value;
+
+            var NotaAluno2 = parseFloat(txtNotaAluno2);
+
+            var media = (NotaAluno1 + NotaAluno2) / 2;
+
+            if (media <= 5) {
+                 alert("REPROVADO");
+            }
+            else if (media > 5 && media <= 6.9) {
+                alert("RECUPERAÇÃO");
+            }
+            else if (media > 7) {
+                alert("APROVADO");
+            }
+            
+        }
+
+    </script>
+
+</body>
+</html>

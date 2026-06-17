@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Dobro, Triplo, Raiz Quadrada</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Dobro, Triplo, Raiz Quadrada</h1>
+
+            <label for="txtNumero">Digite um número:</label>  
+            <input type="text" id="txtNumero">
+
+            <button onclick="botao_click()">Exibar os resultados do calculos</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var txtNumero = parseInt(document.getElementById("txtNumero").value);
+
+            var dobro = txtNumero * 2;
+
+            var triplo = txtNumero * 3;
+
+            var mensagem1 = "O valor do doblo número é " + dobro;
+
+            var mensagem2 = "O valor do triplo do número é " + triplo;
+
+            alert(mensagem1);
+
+            alert(mensagem2);
+
+        }
+
+    </script>
+
+</body>
+</html>

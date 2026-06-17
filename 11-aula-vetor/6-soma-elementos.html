@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Soma dos Elementos</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Soma dos Elementos</h1>
+
+            <label for="txtOsNumero">Digite os número:</label>
+            <input type="number" id="txtOsNumero">
+
+            <button onclick="botao_click()">Exibar a soma</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        var numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        var soma = 0;
+
+        function botao_click() {
+
+            var txtOsNumero = document.getElementById("txtOsNumero");
+
+            var dezNumero = parseInt(txtOsNumero.value);
+
+            for (var i = 0; i < numeros.length; i++) {
+
+                var numero = numeros[i];
+
+                alert(numero);
+
+                soma += numeros[i]
+            }
+            alert("A soma é " + soma);
+
+            numeros = [];
+            txtDezNumero.value = "";
+            txtDezNumero.focus();
+        }
+    </script>
+
+</body>
+</html>

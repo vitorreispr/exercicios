@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Número Positivo, Negativo ou Zero</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Número Positivo, Negativo ou Zero</h1>
+
+            <label for="txtPositivoNegativoZero">Informe um número:</label>
+            
+            <input type="number" id="txtPositivoNegativoZero">
+
+            <button onclick="botao_click()">Exibir Número Positivo, negativo ou Zero</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var txtPositivoNegativoZero = document.getElementById("txtPositivoNegativoZero").value;
+
+            var PositivoNegativoZero = parseFloat(txtPositivoNegativoZero);
+
+            var mensagem = "";
+
+            if (PositivoNegativoZero > 0) {
+                mensagem = "POSITVO";
+            }
+            else if (PositivoNegativoZero < 0) {
+                mensagem = "NEGATIVO";
+            }
+            else if (PositivoNegativoZero == 0) {
+                mensagem = "ZERO";
+            }
+
+            alert(mensagem);
+
+            txtPositivoNegativoZero.value = "";
+            
+
+        }
+
+    </script>
+
+</body>
+</html>

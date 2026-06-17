@@ -1,0 +1,16 @@
+#txtNome {
+    background: gray;
+}
+
+ul li {
+    font-size: 25px
+}
+
+form #txtSobrenome {
+    background: green
+}
+
+form input[type="text"] {
+    height: 25px;
+
+}

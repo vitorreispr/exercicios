@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Par e Impar</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Par e Impar</h1>
+
+            <label for="txtNumero">Digite um número:</label>        
+            <input type="number" id="txtNumero">
+
+            <button onclick="botao_click()">Exibar se é Par ou Impar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var numero = parseInt(document.getElementById("txtNumero").value);
+
+            if (numero % 2 == 0) {
+                alert("O número é Par");
+            }
+            else {
+                alert("O número é Impar");
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
